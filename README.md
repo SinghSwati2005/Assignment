@@ -1,12 +1,72 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Fitness SaaS Landing Page
 
-**Live Deployed Link (Vercel):**[Your Vercel deployment URL here]
+![Next.js](https://img.shields.io/badge/Next.js-16-blue?logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.3-blue?logo=tailwind-css&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel&logoColor=white)
 
-**GitHub Repository Link:**[Your GitHub repository URL here]
+**Live Deployed Link:** [https://assignment-roan-alpha.vercel.app/]  
+**GitHub Repository:** [(https://github.com/SinghSwati2005/Assignment/)]
 
-**Short Notes:**
+---
 
-This Fitness SaaS landing page was built entirely using Vercel v0 with Next.js 16, JavaScript, and Tailwind CSS. The project includes a premium hero section featuring a professional dark theme with subtle grid backgrounds, strategic placement of three fitness imagery, floating stat cards with glassmorphism effects, and animated gradient elements. The features section utilizes a unique asymmetric bento-grid layout with dark backgrounds, gradient orbs, and hover animations. The testimonials section employs glassmorphic card designs with user profiles and star ratings, while the pricing section features three-tier plans with gradient backgrounds and highlighted popular options. The footer provides comprehensive navigation with social links and newsletter signup. All components are fully responsive, use modern React patterns with Lucide icons, and maintain a cohesive blue-purple gradient color scheme throughout. The entire codebase follows SaaS design best practices inspired by Linear, Vercel, and Notion, with emphasis on visual hierarchy, smooth animations, and professional aesthetics.
+## About The Project
+
+This **Fitness SaaS landing page** is a modern, responsive, and visually appealing website built using **Next.js 16, JavaScript, and Tailwind CSS**.  
+
+**Key Features:**
+
+- **Hero Section:**  
+  - Dark theme with subtle grid backgrounds.  
+  - Three fitness images (sourced externally).  
+  - Floating stat cards with **glassmorphism** effect.  
+  - Animated gradient elements.
+
+- **Features Section:**  
+  - Asymmetric bento-grid layout.  
+  - Gradient orbs and hover animations.  
+  - Lucide icons for each feature.
+
+- **Testimonials Section:**  
+  - Glassmorphic cards with user profiles and star ratings.
+
+- **Pricing Section:**  
+  - Three-tier plans with gradient highlights.  
+  - Popular plan highlighted for conversions.
+
+- **Footer:**  
+  - Navigation links, social icons, and newsletter signup.
+
+> **Note:** All images used in this project are sourced externally for demonstration purposes.
+
+---
+
+## Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org)  
+- **Styling:** Tailwind CSS  
+- **Icons:** [Lucide React](https://lucide.dev)  
+- **Language:** JavaScript (React)  
+- **Deployment:** Vercel
+
+---
+
+## Screenshots
+
+![Hero Section]<img width="1855" height="1268" alt="image" src="https://github.com/user-attachments/assets/5ee9d1d0-d414-4911-a6d9-cf64d71c2599" />
+
+
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/your-repo-name.git
+cd your-repo-name
+
 ## Getting Started
 
 First, run the development server:
