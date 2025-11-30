@@ -1,5 +1,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+**Live Deployed Link (Vercel):**[Your Vercel deployment URL here]
+
+**GitHub Repository Link:**[Your GitHub repository URL here]
+
+**Short Notes:**
+
+This Fitness SaaS landing page was built entirely using Vercel v0 with Next.js 16, JavaScript, and Tailwind CSS. The project includes a premium hero section featuring a professional dark theme with subtle grid backgrounds, strategic placement of three fitness imagery, floating stat cards with glassmorphism effects, and animated gradient elements. The features section utilizes a unique asymmetric bento-grid layout with dark backgrounds, gradient orbs, and hover animations. The testimonials section employs glassmorphic card designs with user profiles and star ratings, while the pricing section features three-tier plans with gradient backgrounds and highlighted popular options. The footer provides comprehensive navigation with social links and newsletter signup. All components are fully responsive, use modern React patterns with Lucide icons, and maintain a cohesive blue-purple gradient color scheme throughout. The entire codebase follows SaaS design best practices inspired by Linear, Vercel, and Notion, with emphasis on visual hierarchy, smooth animations, and professional aesthetics.
 ## Getting Started
 
 First, run the development server:
